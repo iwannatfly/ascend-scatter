@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ascend-scatter"
+version = "0.1.0"
+description = "在昇腾 NPU 上按索引写入张量并聚合重复位置"
+readme = "README.md"
+requires-python = ">=3.9"
+
+[tool.setuptools]
+packages = ["ascend_scatter"]
